@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tools Directory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="hero">
+        <div class="container hero-content">
+            <h1>Discover the Best AI Tools</h1>
+            <p>Explore our curated list of top-rated AI tools for video, writing, image generation, coding, and voice.
+            </p>
+
+            <div class="search-container">
+                <i class="fa-solid fa-search search-icon"></i>
+                <input type="text" id="searchInput" placeholder="Search for tools (e.g., 'video', 'coding')...">
+            </div>
+
+            <div class="categories" id="categoryFilters">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="Video">Video</button>
+                <button class="category-btn" data-category="Writing">Writing</button>
+                <button class="category-btn" data-category="Image">Image</button>
+                <button class="category-btn" data-category="Voice">Voice</button>
+                <button class="category-btn" data-category="Coding">Coding</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="tools-grid" id="toolsGrid">
+            <!-- Tools will be injected here by JavaScript -->
+        </div>
+        <div id="noResults" class="no-results hidden">
+            <p>No tools found matching your criteria.</p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 AI Tools Directory. Made by Ahmad <span style="font-size: 1.2em;">🇵🇰</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
